@@ -87,6 +87,7 @@ the commands that pop up after doing this allows you to create a partition
 
 ![image](https://user-images.githubusercontent.com/122931092/226478313-a88f95ec-c76a-4305-9bf4-134626c5b04d.png)
 
+![image](https://user-images.githubusercontent.com/122931092/226490170-8b592237-f7ad-45c7-98b2-a04e586f4150.png)
 
 
 
