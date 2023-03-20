@@ -73,3 +73,20 @@ Commands in Linux:
 
 lsblk shows all the disks
 
+![image](https://user-images.githubusercontent.com/122931092/226475624-9191c211-9971-4e0e-a9fa-e9b456e1ada4.png)
+this image shows another command to see the disks and how to get access to use the command
+
+![image](https://user-images.githubusercontent.com/122931092/226475766-8d467b4d-ece9-4fbc-911d-60ba53c5b41a.png)
+this is what it shows
+
+IDE disks look like this: /dev/hdx x can be any letter
+
+![image](https://user-images.githubusercontent.com/122931092/226477669-ee37a7ed-aeb5-4351-8e0a-9329867533de.png)
+
+the commands that pop up after doing this allows you to create a partition
+
+![image](https://user-images.githubusercontent.com/122931092/226478313-a88f95ec-c76a-4305-9bf4-134626c5b04d.png)
+
+
+
+
