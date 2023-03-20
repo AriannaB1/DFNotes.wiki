@@ -49,7 +49,27 @@ This command turned the shellScript into a usable file
 
 This shows how to run the file
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 
+Disk partitioning is for organizing files or to run different operating systems
 
+MBR Partitioning Schemes- DOS is the same scheme, it was the first partitioning scheme. Limitations: 1. can only support 4 primary partitions 2. It only supports a partition size up to 2TB.
 
+GPT Partitioning scheme- Can support up to 128 primary partitions.
+
+commands in windows:
+
+diskpart
+
+list disk
+
+select disk #
+
+list partition
+
+In Linux letters represent the disks and numbers represent the partitions = sda, sdb, sdc are disks, sda1 sda2 are partitions - any number can be given to a partition
+
+Commands in Linux:
+
+lsblk shows all the disks
 
