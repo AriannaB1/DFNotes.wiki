@@ -92,3 +92,13 @@ the commands that pop up after doing this allows you to create a partition
 mkdir mntPnt1
 
 sudo mount /dev/sdb1
+
+![image](https://user-images.githubusercontent.com/122931092/227371898-f784c898-b9ba-4b71-be41-e31dbc371cd1.png)
+this is what those commands do
+
+![image](https://user-images.githubusercontent.com/122931092/227372130-cbe833ab-7a92-4c7a-a0fc-d177b25432a4.png)
+The bottom command changes the owner of the mount
+
+![image](https://user-images.githubusercontent.com/122931092/227372365-aa427328-4212-4908-94d1-c2b68763623d.png)
+this brings you to the mount directory and creates a text file in that directory
+
