@@ -89,7 +89,7 @@ the commands that pop up after doing this allows you to create a partition
 
 ![image](https://user-images.githubusercontent.com/122931092/226490170-8b592237-f7ad-45c7-98b2-a04e586f4150.png)
 
-mkdir mntPnt1
+mkdir mntPnt1- creates the directory
 
 sudo mount /dev/sdb1
 
@@ -102,3 +102,23 @@ The bottom command changes the owner of the mount
 ![image](https://user-images.githubusercontent.com/122931092/227372365-aa427328-4212-4908-94d1-c2b68763623d.png)
 this brings you to the mount directory and creates a text file in that directory
 
+![image](https://user-images.githubusercontent.com/122931092/227372963-a0d248ad-c4cf-4d6a-8318-579d19192cb8.png)
+this shows how to unmount, you cannot be in the directory when trying to unmount
+
+noatime- do not update the access time
+
+![image](https://user-images.githubusercontent.com/122931092/227373598-5f3aca22-1486-454f-b9cf-f312b29b1c43.png)
+remounts the partition as read only
+
+ if- input file
+
+of- output file
+
+![image](https://user-images.githubusercontent.com/122931092/227374274-d27f23dd-6f78-4856-bc52-ace94d685773.png)
+the command for creating a dd image
+
+sudo sha1sum /dev/sdb1 is to show the SHA1 hash of your input image
+
+sha1sum image1.dd shows the SHA1 has of your output image
+
+md5sum image1.dd shows the MD5 hash
