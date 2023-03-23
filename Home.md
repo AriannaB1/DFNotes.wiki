@@ -122,3 +122,13 @@ sudo sha1sum /dev/sdb1 is to show the SHA1 hash of your input image
 sha1sum image1.dd shows the SHA1 has of your output image
 
 md5sum image1.dd shows the MD5 hash
+
+![image](https://user-images.githubusercontent.com/122931092/227375990-8ecfaba6-5403-4e77-a724-4d4b17bbb44b.png)
+This command gets rid of bad sectors in an image
+
+![image](https://user-images.githubusercontent.com/122931092/227377186-b0e13f5e-3d96-48f4-88ef-15488da02c21.png)
+this command makes your image a synced image, which means that bad sectors are filled with place holders
+
+![image](https://user-images.githubusercontent.com/122931092/227377585-39ea3c87-42cf-4754-8eb9-3602c137f0af.png)
+any number can be placed as the copying number, this is changing the block size
+
