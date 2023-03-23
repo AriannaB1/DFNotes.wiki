@@ -91,4 +91,4 @@ the commands that pop up after doing this allows you to create a partition
 
 mkdir mntPnt1
 
-
+sudo mount /dev/sdb1
