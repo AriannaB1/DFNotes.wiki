@@ -146,3 +146,6 @@ chown- change owner
 In this image it shows me mounting the disk, and changing the owner of the disk to me
 
 
+![image](https://user-images.githubusercontent.com/122931092/228081828-b47b32e0-72ca-479f-a8e9-7402865a075f.png)
+this is where I copied a partition from one disk into another disks mount
+
