@@ -132,3 +132,17 @@ this command makes your image a synced image, which means that bad sectors are f
 ![image](https://user-images.githubusercontent.com/122931092/227377585-39ea3c87-42cf-4754-8eb9-3602c137f0af.png)
 any number can be placed as the copying number, this is changing the block size
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+The file system is used as a map to show you where the files are stored in the disk.
+
+Once a partition is mounted, it is called  a volume.
+
+dd for disk wiping - sudo dd if=/dev/zero of=/dev/sdb1 conv=noerror,sync bs=1M
+
+chown- change owner
+
+![image](https://user-images.githubusercontent.com/122931092/228078966-5c46fa9c-715c-4fc8-8f60-dc76ea608ad0.png)
+In this image it shows me mounting the disk, and changing the owner of the disk to me
+
+
