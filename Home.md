@@ -12,6 +12,8 @@ pwd = shows you your current directory
 
 cd = directory change ex: cd Documents
 
+lsblk -f = show's the type of file system is used
+
 ![image](https://user-images.githubusercontent.com/122931092/224179053-bd6c4e78-af9a-41f3-978a-d82ff0a4368c.png)
 
 cat = shows what is in a file
