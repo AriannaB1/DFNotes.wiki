@@ -149,3 +149,10 @@ In this image it shows me mounting the disk, and changing the owner of the disk 
 ![image](https://user-images.githubusercontent.com/122931092/228081828-b47b32e0-72ca-479f-a8e9-7402865a075f.png)
 this is where I copied a partition from one disk into another disks mount
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Imaging- sudo dd if=/dev/sdb of=image.dd
+
+restoring- sudo dd if=imag.dd of=/dev/sdd
+
+clone- sudo dd if=/dev/sdb of=/dev/sdc
