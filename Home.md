@@ -158,3 +158,13 @@ Imaging- sudo dd if=/dev/sdb of=image.dd
 restoring- sudo dd if=imag.dd of=/dev/sdd
 
 clone- sudo dd if=/dev/sdb of=/dev/sdc
+
+nc -l 'server #'
+
+nc -l 'ip address' 'server #'
+
+To connect to a server you need to get the ip address, ip -br a is the command to get the ip address
+
+![image](https://user-images.githubusercontent.com/122931092/229638897-808ca93c-355a-4d59-9542-d12a1bd279da.png)
+![image](https://user-images.githubusercontent.com/122931092/229638927-37e38aee-4b17-4df5-9edd-99b575bd04df.png)
+
