@@ -168,3 +168,10 @@ To connect to a server you need to get the ip address, ip -br a is the command t
 ![image](https://user-images.githubusercontent.com/122931092/229638897-808ca93c-355a-4d59-9542-d12a1bd279da.png)
 ![image](https://user-images.githubusercontent.com/122931092/229638927-37e38aee-4b17-4df5-9edd-99b575bd04df.png)
 
+echo "words" > for120.txt
+
+nc -l 12345 < for120.txt
+
+This is typed in windows- nc.exe ip of the other machine port # > for120.txt
+
+Then type dir to see the file
