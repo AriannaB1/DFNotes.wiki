@@ -180,3 +180,32 @@ Bind shell-
 ![image](https://user-images.githubusercontent.com/122931092/230503453-08cf8aac-5805-486c-a27d-aef9146c032e.png)
 
 Reverse shell- rm -f /tmp/fifo; mkfifo /tmp/fifo;
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+![image](https://user-images.githubusercontent.com/122931092/231891492-1bcb02d0-2ada-4246-8564-e79ff147dd1a.png)
+
+These tools all you to read the media in an E01 file
+
+![image](https://user-images.githubusercontent.com/122931092/231892246-4b14b925-a285-49e1-ad87-26ae61234a62.png)
+
+This command shows the hashes stored in the E01 image
+
+![image](https://user-images.githubusercontent.com/122931092/231892403-401fdbfa-ae67-4102-a7a3-60a92b3b91f6.png)
+
+this command shows all of the data in the E01 image
+
+![image](https://user-images.githubusercontent.com/122931092/231894079-49cfd173-e5b7-43c2-bc2c-0aa6c1669185.png)
+
+this creates an E01 image in Linux, it will ask for a case number and a description which you can fill with whatever. It will ask for a media type, click enter for the default. Then you have to click if its physical or logical, type logical. Then it will ask what format you want, for the class click enter because the default is encase6. For compression method click enter. For compression level click enter. For start to acquire at offset, click enter. For the # of bytes to acquire click enter. For evidence segment file size in bytes click enter. Keep clicking enter for the rest. 
+
+![image](https://user-images.githubusercontent.com/122931092/231895633-1d445ff3-bf6f-404b-8dda-21750c584647.png)
+
+This mounts the E01 image to a directory
+
+sudo fdisk -l dir1/ewf1 shows you the content of the disk, the directory and image may be different
+
+![image](https://user-images.githubusercontent.com/122931092/231897704-0dc66c22-62b6-410f-9503-114c7e10d693.png)
+
+you dont have to use offset if you have a logical image
+
