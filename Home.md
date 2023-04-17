@@ -210,3 +210,5 @@ sudo fdisk -l dir1/ewf1 shows you the content of the disk, the directory and ima
 you dont have to use offset if you have a logical image
 
  the partition starts at sector 128. since each sector is 512 bytes, then we can determine the starting byte as 128*512. this is the math to figure out the offset.
+
+ewfverify -d SHA1
