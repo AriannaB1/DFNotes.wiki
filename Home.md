@@ -212,3 +212,6 @@ you dont have to use offset if you have a logical image
  the partition starts at sector 128. since each sector is 512 bytes, then we can determine the starting byte as 128*512. this is the math to figure out the offset.
 
 ewfverify -d SHA1
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+![image](https://github.com/AriannaB1/DFNotes/assets/122931092/2ff3d67e-77d5-41dd-90f0-5ee8569441b7)
