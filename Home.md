@@ -215,3 +215,4 @@ ewfverify -d SHA1
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ![image](https://github.com/AriannaB1/DFNotes/assets/122931092/2ff3d67e-77d5-41dd-90f0-5ee8569441b7)
+How to see domain accounts and local accounts
