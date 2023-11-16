@@ -228,3 +228,7 @@ How to use different commands for attrib
 ![image](https://github.com/AriannaB1/DFNotes/assets/122931092/7e244d11-979a-4d79-8579-85deae170942)
 
 this is how to use robocopy to copy files to a directory
+
+![image](https://github.com/AriannaB1/DFNotes/assets/122931092/12d1cc96-3f2b-4e84-bbaa-8a9c80fdce9a)
+
+this allows us to see files and folders that may be hidden even with the hidden files box checked
