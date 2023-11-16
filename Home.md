@@ -216,3 +216,11 @@ ewfverify -d SHA1
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ![image](https://github.com/AriannaB1/DFNotes/assets/122931092/2ff3d67e-77d5-41dd-90f0-5ee8569441b7)
 How to see domain accounts and local accounts
+
+![image](https://github.com/AriannaB1/DFNotes/assets/122931092/8dcb3ece-3308-40ed-9a9a-68aaa9b4a380)
+
+How to see the attributes of a folder or file
+
+![image](https://github.com/AriannaB1/DFNotes/assets/122931092/2ecf7463-981f-47be-ad18-5f88baff1380)
+
+How to use different commands for attrib
