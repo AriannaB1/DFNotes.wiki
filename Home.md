@@ -224,3 +224,7 @@ How to see the attributes of a folder or file
 ![image](https://github.com/AriannaB1/DFNotes/assets/122931092/2ecf7463-981f-47be-ad18-5f88baff1380)
 
 How to use different commands for attrib
+
+![image](https://github.com/AriannaB1/DFNotes/assets/122931092/7e244d11-979a-4d79-8579-85deae170942)
+
+this is how to use robocopy to copy files to a directory
